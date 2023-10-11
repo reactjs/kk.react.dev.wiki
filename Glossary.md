@@ -1,6 +1,6 @@
 
 * app — қосымша
-* child — eншілес
+* child — eнші
 * parent — негізгі
 * passing data — деректерді жіберу
 * props — пропс
