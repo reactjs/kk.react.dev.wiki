@@ -6,4 +6,5 @@
 * props — пропс
 * state — күй
 * header — тақырыб
+* value — мән
 
