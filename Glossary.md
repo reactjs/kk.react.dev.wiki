@@ -3,7 +3,8 @@
 * child — eнші
 * parent — негізгі
 * passing data — деректерді жіберу
-* props — пропс
+* prop — проп
+* props — пропстар
 * sandbox — құмжәшіг
 * state — күй
 * header — тақырыб
