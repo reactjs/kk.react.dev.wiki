@@ -3,6 +3,7 @@
 * extension - кеңейтім
 * continuous integration - үздіксіз біріктіру
 * child — eнші
+* inspect — зерттеу
 * parent — негізгі
 * passing data — деректерді жіберу
 * performance - өнімділік
