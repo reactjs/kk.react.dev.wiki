@@ -5,6 +5,7 @@
 * passing data — деректерді жіберу
 * prop — проп
 * props — пропстар
+* linting — линтинг
 * sandbox — құмжәшіг
 * state — күй
 * header — тақырыб
