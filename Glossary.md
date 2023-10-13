@@ -1,5 +1,6 @@
 
 * app — қосымша
+* continuous integration - үздіксіз біріктіру
 * child — eнші
 * parent — негізгі
 * passing data — деректерді жіберу
@@ -10,4 +11,3 @@
 * state — күй
 * header — тақырыб
 * value — мән
-
