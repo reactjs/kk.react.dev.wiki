@@ -1,5 +1,6 @@
 
 * app — қосымша
+* extension - кеңейтім
 * continuous integration - үздіксіз біріктіру
 * child — eнші
 * parent — негізгі
