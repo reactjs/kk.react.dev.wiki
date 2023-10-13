@@ -4,6 +4,7 @@
 * child — eнші
 * parent — негізгі
 * passing data — деректерді жіберу
+* performance - өнімділік
 * prop — проп
 * props — пропстар
 * linting — линтинг
